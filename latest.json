@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "11:38 IST (late: first brief, written after the open; built only from pre-open information)",
+  "bias": "down",
+  "confidence": "low",
+  "score": -2,
+  "headline": "Mild downward lean: hawkish Fed hike and weak GIFT Nifty, but Asia and Wall Street held up",
+  "reasons": [
+    "Fed raised rates to 4.00-4.25% (unanimous) and signalled two more hikes in 2027: a hawkish surprise on the outlook, though the hike itself was expected",
+    "GIFT Nifty about 0.3% lower (25,930 at 08:03 IST), pointing to a soft open",
+    "FIIs sold Rs 10,230 cr on Tuesday; DIIs bought Rs 14,879 cr and absorbed it",
+    "Offsetting: Wall Street closed flat after an intraday dip, Asia mostly higher (Kospi +2.0%, Nikkei +0.5%), Brent steady near $89.5",
+    "Nifty sits between 25,450 and 26,150 after four up days, close to the double-top resistance, so a range day is as likely as a fall"
+  ],
+  "cues": {
+    "gift_nifty": "25,930 (-0.29%)",
+    "us_close": "S&P 500 +0.01%, Nasdaq +0.16%, Dow -0.01%",
+    "fed": "Hike to 4.00-4.25%, 2 more hikes signalled for 2027",
+    "asia": "Kospi +1.96%, Nikkei +0.47%, Hang Seng +0.11%",
+    "brent_crude": "$89.50 (-0.2%)",
+    "usd_inr": "92.54",
+    "fii_dii_prev_day": "FII -10,230 cr / DII +14,879 cr",
+    "india_vix": "not confirmed (15.16 on 7 Dec)",
+    "nifty_range": "support 25,450-25,750, resistance 26,000-26,150"
+  },
+  "event_flag": true,
+  "events_today": [
+    "Reaction day to the Fed hike (decision came after the Indian close)",
+    "Sensex weekly expiry (Thursday)",
+    "Gulf tensions in the news (Houthi strike on Riyadh, Qatar-Iran LNG tanker accusation)"
+  ],
+  "watch": [
+    "A close above 26,150 would break the double top; below 25,700 weakens the range",
+    "IT stocks (Nifty IT was down about 1.9% at the open) and banks for index direction"
+  ],
+  "sources": [
+    {"title": "HDFC Sky: Gift Nifty signals marginally lower open, 10 Dec 2026", "url": "https://hdfcsky.com/news/gift-nifty-signals-marginally-lower-open-for-sensex-nifty-on-thursday-us-fed-hikes-ratedec-10-2026"},
+    {"title": "Kotak Neo: Pre-market 10 December 2026", "url": "https://www.kotakneo.com/news/market-news/pre-market-10-december-2026-gift-nifty-signals-negative-opening-as-markets-assess-fed-rate-hike-and-2027-outlook/"},
+    {"title": "Schwab: Fed hikes rates, signals more aggressive path", "url": "https://www.schwab.com/learn/story/fomc-meeting"},
+    {"title": "CNBC: Fed interest rate decision December 2026", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"}
+  ]
+}
