@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "10:40 IST (late: written after the open; built only from pre-open information)",
+  "bias": "down",
+  "confidence": "low",
+  "score": -2,
+  "headline": "Down lean: US stocks fell about 3% on hot inflation and a hawkish Fed, Asia sold off, FIIs bought",
+  "reasons": [
+    "US stocks fell sharply on Thursday: Dow -3.13%, S&P 500 -2.91%, Nasdaq -3.03% after November CPI of 3.7% and the Fed's hike with more signalled",
+    "Asia fell hard on Friday morning: Kospi -4.32%, Nikkei -3.2%, Hang Seng -1.37%; AI-funding worries hit tech",
+    "GIFT Nifty about 25,658 at 08:00 IST, only about 0.24% below Nifty's close of 25,719.45, a milder gap than the global fall",
+    "Offsetting: FIIs bought Rs 4,986 cr and DIIs Rs 3,944 cr on Thursday, the second day of FII buying",
+    "Brent reports conflict (about $88.7 down 1.6% in one source, $89.89 up 0.2% in another), so it is not scored"
+  ],
+  "cues": {
+    "gift_nifty": "25,658 at 08:00 IST (about -0.24% vs Nifty close 25,719.45)",
+    "us_close": "Dow -3.13%, S&P 500 -2.91%, Nasdaq -3.03% (US VIX +26.5% to 26.23)",
+    "fed": "Hike of 0.25 points, more increases signalled for 2027; November CPI 3.7% y/y",
+    "asia": "Kospi -4.32%, Nikkei -3.2%, Hang Seng -1.37%, Taiwan -5.34%",
+    "brent_crude": "not confirmed (sources differ: $88.74 -1.6% vs $89.89 +0.2%)",
+    "usd_inr": "92.75 (rupee weaker by 17 paise on Thursday)",
+    "fii_dii_prev_day": "FII +4,986 cr / DII +3,944 cr",
+    "india_vix": "not found",
+    "nifty_range": "support 25,500, resistance about 26,000; above 25,800 needed to regain strength"
+  },
+  "event_flag": true,
+  "events_today": [
+    "Reaction day to the biggest US fall in the period: hot CPI plus the Fed's hawkish outlook",
+    "AI infrastructure funding worries behind the tech sell-off"
+  ],
+  "watch": [
+    "Nifty 25,500 support; a hold above 25,800 would signal recovery",
+    "IT and other global-linked stocks, the rupee and crude"
+  ],
+  "sources": [
+    {"title": "Kotak Neo: Pre-market 11 December 2026", "url": "https://www.kotakneo.com/news/market-news/pre-market-11-december-2026-gift-nifty-signals-weak-opening-as-feds-hawkish-outlook-and-us-sell-off-weigh-on-sentiment/"},
+    {"title": "HDFC Sky: Gift Nifty points to lower open, 11 Dec 2026", "url": "https://hdfcsky.com/news/gift-nifty-points-to-lower-open-for-indian-markets-as-global-cues-turn-negative-dec-11-2026"},
+    {"title": "The Open Press: Stock market today, 11 Dec 2026", "url": "https://theopenpress.in/article/stock-market-today-december-11-2026-nifty-sensex-global-market"},
+    {"title": "Upstox: GIFT Nifty signals weak open on Dec 11", "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-recover-today-gift-nifty-futures-signal-weak-open-on-dec-11-amid-global-selloff-key-things-to-watch/article-204858/"}
+  ]
+}
