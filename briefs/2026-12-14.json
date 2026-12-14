@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "08:45 IST",
+  "bias": "up",
+  "confidence": "medium",
+  "score": 3,
+  "headline": "Gap-up signals: GIFT Nifty +0.56%, Wall Street rebound, Brent at 4-month low; FII selling is the caveat",
+  "reasons": [
+    "GIFT Nifty at about 26,067-26,079 versus Nifty's 25,921.80 close (+0.56%): points to a gap-up open",
+    "US rebounded on Friday: Nasdaq +1.09%, S&P 500 +0.28% (Dow -0.31%), after Thursday's sharp fall",
+    "Brent fell about 6% on Friday to $84.77, lowest since August (Iran fears eased); only +0.75% to +1.08% on Monday morning, so not scored",
+    "Asia mostly up: Nikkei about +2.4%, Kospi about +2.4%; Hang Seng and Shanghai sources disagree or are flat to lower",
+    "Against: FIIs sold Rs 444 cr on Friday (DII bought Rs 1,272 cr), the Fed has signalled more rate hikes, AI/tech jitters remain; Nifty resistance near 26,000"
+  ],
+  "cues": {
+    "gift_nifty": "26,067.5 at 7:01 IST, +145.7 pts (+0.56%) vs Nifty close 25,921.80; another source 26,076.5 (+0.29% vs its own previous close)",
+    "us_close": "Fri 11 Dec: S&P 500 +0.28% to 7,066.17; Nasdaq +1.09% to 23,587.96; Dow -0.31% to 48,993.88; all three down for the week",
+    "fed": "Hawkish: Fed has signalled more rate hikes in 2027; no Fed decision today",
+    "asia": "Monday morning: Nikkei about +2.4%, Kospi about +2.4%, Hang Seng and Shanghai mixed across sources (Hang Seng -0.88% to +0.72%)",
+    "brent_crude": "$85.18-85.41, +0.75% to +1.08% on Monday morning; Friday settle $84.77 (-6%, lowest since August)",
+    "usd_inr": "about 92.32 per US dollar (change not stated)",
+    "fii_dii_prev_day": "Fri 11 Dec provisional: FII net sold Rs 444.45 cr; DII net bought Rs 1,272.32 cr",
+    "india_vix": "14.84, +2.2%",
+    "nifty_range": "Support 25,700; resistance 26,000, a close above it could open 26,500"
+  },
+  "event_flag": false,
+  "events_today": [
+    "G20 Leaders' Summit opens in Miami (14-15 Dec)",
+    "Seven mainboard IPOs open 14-18 Dec",
+    "This week: US PPI, US flash PMI, jobless claims; Oracle, Micron, Accenture results"
+  ],
+  "watch": [
+    "Nifty 26,000 (resistance; a close above opens 26,500) and 25,700 (support)",
+    "Whether the gap-up holds or fades with FII selling",
+    "Brent: a rebound above about $88 would turn this line negative"
+  ],
+  "sources": [
+    {
+      "title": "Kotak Neo: Pre-Market 14 December 2026",
+      "url": "https://www.kotakneo.com/news/market-news/pre-market-14-december-2026-gift-nifty-points-to-a-positive-start-as-investors-assess-crude-oil-and-global-ai-concerns/"
+    },
+    {
+      "title": "DSIJ: Pre-Market Update, GIFT Nifty signals positive start",
+      "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-for-indian-markets-crude-oil-g20-summit-in-focus-today-60961"
+    },
+    {
+      "title": "Upstox: GIFT Nifty hints gap-up open on Dec 14",
+      "url": "https://upstox.com/news/market-news/stocks/strong-start-for-indian-stocks-today-gift-nifty-futures-hint-gap-up-open-on-dec-14-key-factors-investors-need-to-track/article-204953/"
+    },
+    {
+      "title": "How major US stock indexes fared Friday 12/11/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+    },
+    {
+      "title": "Finviz: Tech Helps S&P 500, Nasdaq Finish the Week Strong",
+      "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+    }
+  ]
+}
