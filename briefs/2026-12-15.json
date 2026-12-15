@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "07:55 IST",
+  "bias": "neutral",
+  "confidence": "low",
+  "score": 0,
+  "headline": "Gap-up GIFT Nifty and FII buying clash with a weak US close and Asia selloff; neutral",
+  "reasons": [
+    "GIFT Nifty about 26,057, roughly +0.5% over Nifty's 25,931.50 close (+1)",
+    "FIIs net bought Rs 1,742 cr on Dec 14; DIIs also bought Rs 812 cr (+1)",
+    "Against: S&P 500 -1.15%, Nasdaq 100 -1.37% on AI financing and rate worries (-1)",
+    "Against: Asia mostly lower, Nikkei about -0.9%, Hang Seng -1.3%, Kospi -2.9% (-1)",
+    "Brent flat near $84.5; India-US interim trade deal supportive but Hormuz tanker claims and 6.17% inflation offset (0)"
+  ],
+  "cues": {
+    "gift_nifty": "About 26,057-26,060 at 07:15 IST, roughly +0.5% vs Nifty close 25,931.50 (sources differ on baseline)",
+    "us_close": "Dec 14: S&P 500 -1.15% (6,984.58), Nasdaq 100 -1.37%, Dow -1.01%",
+    "fed": "not found",
+    "asia": "Mostly lower: Nikkei -0.9%, Hang Seng -1.26%, Kospi -2.88% (Upstox); Chanakya shows a mixed picture",
+    "brent_crude": "About $84.5/bbl, flat (+0.09% to -0.38% by source)",
+    "usd_inr": "not found",
+    "fii_dii_prev_day": "Dec 14 provisional: FII net +Rs 1,742 cr, DII net +Rs 812 cr",
+    "india_vix": "not found",
+    "nifty_range": "Support 25,925 / 25,863-25,909; resistance 25,954-26,000, then 26,020-26,053 and 26,068-26,079"
+  },
+  "event_flag": false,
+  "events_today": [
+    "India-US interim trade deal news",
+    "Listings: Milestone Gears, Mehta Hitech"
+  ],
+  "watch": [
+    "Hold above 25,925 / 25,863 support",
+    "Break above 26,000-26,053 resistance zone",
+    "Hormuz tanker reports and crude reaction"
+  ],
+  "sources": [
+    {"title": "Business Today: GIFT Nifty up 124 points", "url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-124-points-mm-apollo-hospitals-ultratech-acme-solar-among-top-stocks-in-focus-573246-2026-12-15"},
+    {"title": "Upstox: GIFT Nifty hints gap-up opening on Dec 15", "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021/"},
+    {"title": "Chanakya Nipothi: Nifty & Bank Nifty Outlook, 15 December 2026", "url": "https://chanakyanipothi.com/nifty-bank-nifty-outlook-15-december-2026/"},
+    {"title": "Tapetide: FII and DII Flows in December 2026", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"}
+  ]
+}
