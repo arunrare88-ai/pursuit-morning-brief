@@ -1,42 +1,58 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "07:55 IST",
+  "date": "2026-12-16",
+  "generated_at": "08:05 IST",
   "bias": "neutral",
   "confidence": "low",
-  "score": 0,
-  "headline": "Gap-up GIFT Nifty and FII buying clash with a weak US close and Asia selloff; neutral",
+  "score": -1,
+  "headline": "Weak US and Asia cues vs FII buying and a falling VIX; GIFT Nifty only slightly soft, neutral",
   "reasons": [
-    "GIFT Nifty about 26,057, roughly +0.5% over Nifty's 25,931.50 close (+1)",
-    "FIIs net bought Rs 1,742 cr on Dec 14; DIIs also bought Rs 812 cr (+1)",
-    "Against: S&P 500 -1.15%, Nasdaq 100 -1.37% on AI financing and rate worries (-1)",
-    "Against: Asia mostly lower, Nikkei about -0.9%, Hang Seng -1.3%, Kospi -2.9% (-1)",
-    "Brent flat near $84.5; India-US interim trade deal supportive but Hormuz tanker claims and 6.17% inflation offset (0)"
+    "US close Dec 15: S&P 500 -1.30%, Nasdaq -0.87%, Dow -1.62% after NY Fed's Williams said more tightening is likely (-1)",
+    "Asia weak at 7 AM IST: Nikkei -1.85%, Australia -1.67%, Singapore -0.87%, China -0.37% (-1)",
+    "Fed hiked to 4-4.25% on Dec 9 and tone stays hawkish; India CPI 6.17% and RBI hike also weigh (-1)",
+    "For: FIIs net bought Rs 1,068 cr on Dec 15 (DIIs net sold Rs 2,476 cr); India VIX fell about 4.8% to near 14.2 (+2)",
+    "GIFT Nifty 25,857.50 is about 0.17% below Nifty's 25,900.60 close and Brent is flat near $83.6 (0)"
   ],
   "cues": {
-    "gift_nifty": "About 26,057-26,060 at 07:15 IST, roughly +0.5% vs Nifty close 25,931.50 (sources differ on baseline)",
-    "us_close": "Dec 14: S&P 500 -1.15% (6,984.58), Nasdaq 100 -1.37%, Dow -1.01%",
-    "fed": "not found",
-    "asia": "Mostly lower: Nikkei -0.9%, Hang Seng -1.26%, Kospi -2.88% (Upstox); Chanakya shows a mixed picture",
-    "brent_crude": "About $84.5/bbl, flat (+0.09% to -0.38% by source)",
-    "usd_inr": "not found",
-    "fii_dii_prev_day": "Dec 14 provisional: FII net +Rs 1,742 cr, DII net +Rs 812 cr",
-    "india_vix": "not found",
-    "nifty_range": "Support 25,925 / 25,863-25,909; resistance 25,954-26,000, then 26,020-26,053 and 26,068-26,079"
+    "gift_nifty": "25,857.50 at 7:03 AM IST, -0.20% vs its previous close and about 43 points (-0.17%) below Nifty's 25,900.60 close",
+    "us_close": "Dec 15: S&P 500 -1.30% (6,893.46), Nasdaq -0.87% (23,106.43), Dow -1.62% (47,713.51); S&P futures about -0.36% early Dec 16",
+    "fed": "Fed raised rates to 4%-4.25% on Dec 9; NY Fed's Williams said inflation is much too high and further tightening is likely next year (hawkish)",
+    "asia": "Early Dec 16: Nikkei -1.85%, Australia -1.67%, Singapore -0.87%, China -0.37%; Kospi and Hang Seng not found",
+    "brent_crude": "About $83.56/bbl, +0.47% in early trade (Feb Brent near $83.24 after the US close)",
+    "usd_inr": "About 91.99 intraday on Dec 15 (rupee +0.19%); closing level not found",
+    "fii_dii_prev_day": "Dec 15 provisional: FII net +Rs 1,068 cr, DII net -Rs 2,476 cr",
+    "india_vix": "Dec 15: fell about 4.8% (headline says 5.08% to 14.21); Dec 16 pre-open reading not found",
+    "nifty_range": "Support 25,879-25,858, then 25,836-25,794 (20-day average 25,747); resistance 25,922-25,965, then 26,012-26,029"
   },
   "event_flag": false,
   "events_today": [
-    "India-US interim trade deal news",
-    "Listings: Milestone Gears, Mehta Hitech"
+    "Trump-Xi meeting outcome in focus after the G20",
+    "Follow-through to hawkish Fed talk and India CPI 6.17%"
   ],
   "watch": [
-    "Hold above 25,925 / 25,863 support",
-    "Break above 26,000-26,053 resistance zone",
-    "Hormuz tanker reports and crude reaction"
+    "Hold above 25,858-25,794 support; below 25,747 the bullish view weakens",
+    "Reclaim 25,922-25,965, then 26,000-26,029",
+    "Crude and tech/AI-led global selloff"
   ],
   "sources": [
-    {"title": "Business Today: GIFT Nifty up 124 points", "url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-124-points-mm-apollo-hospitals-ultratech-acme-solar-among-top-stocks-in-focus-573246-2026-12-15"},
-    {"title": "Upstox: GIFT Nifty hints gap-up opening on Dec 15", "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021/"},
-    {"title": "Chanakya Nipothi: Nifty & Bank Nifty Outlook, 15 December 2026", "url": "https://chanakyanipothi.com/nifty-bank-nifty-outlook-15-december-2026/"},
-    {"title": "Tapetide: FII and DII Flows in December 2026", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"}
+    {
+      "title": "Chanakya Nipothi: Nifty & Bank Nifty Outlook, 16 December 2026",
+      "url": "https://chanakyanipothi.com/nifty-bank-nifty-outlook/"
+    },
+    {
+      "title": "DSIJ: Closing Bell, Nifty 50 ends at 25,900",
+      "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-ends-at-25900-sensex-falls-143-points-due-to-profit-booking-61013"
+    },
+    {
+      "title": "HDFC Sky: Market close report, 15 December 2026",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-15-2026-nifty-sensex-edge-lower-as-inflation-offsets-us-trade-deal-ai-rotation"
+    },
+    {
+      "title": "The Company Chronicle: Stocks close lower, Dow drops 786 points",
+      "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+    },
+    {
+      "title": "Tapetide: FII and DII Flows in December 2026",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    }
   ]
 }
