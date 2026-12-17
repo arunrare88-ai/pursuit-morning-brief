@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "07:45 IST",
+  "bias": "up",
+  "confidence": "low",
+  "score": 2,
+  "headline": "Mild up bias: US chip rebound and Asia up, but Brent jump and Fed-hike worries cap it",
+  "reasons": [
+    "US rebounded on Dec 16: S&P 500 +1.17%, Nasdaq +1.48% (chips +6%); Nikkei about +1.8% and Kospi about +1.9% in morning trade",
+    "FII net bought Rs 1,984 cr on Dec 16 (provisional); DII net sold Rs 426 cr",
+    "Against: Brent settled $86.18, +3.6% on tanker attacks near Basra; GIFT Nifty is flat at 25,665.50, so no gap-up is signalled",
+    "Against: hot US PPI and a Fed that hiked on Dec 9 and signalled more in 2027; US 10-year at 4.90%; India VIX 14.58, up 2.3%",
+    "Nifty fell 0.90% to 25,666.70 on Dec 16, a second straight fall led by IT and PSU banks"
+  ],
+  "cues": {
+    "gift_nifty": "25,665.50 at 7 am IST vs Nifty close 25,666.70: about 0.0% (flat)",
+    "us_close": "Dec 16: S&P 500 6,974.08 (+1.17%), Nasdaq 23,448.50 (+1.48%), Dow 47,916.42 (+0.43%)",
+    "fed": "Fed raised rates 25 bp on Dec 9 and signalled more hikes in 2027; no Fed decision this week; hot PPI keeps hike fears alive; 10-year yield 4.90%",
+    "asia": "Morning trade Dec 17: Nikkei about +1.8%, Kospi about +1.9%, Hang Seng about -0.7%, Shanghai about -0.15%",
+    "brent_crude": "Settled $86.18 on Dec 16 (+3.62%); about $87 early Dec 17 on tanker attacks",
+    "usd_inr": "92.09 at Dec 16 close",
+    "fii_dii_prev_day": "Dec 16 provisional: FII net +Rs 1,984 cr, DII net -Rs 426 cr",
+    "india_vix": "14.58 on Dec 16, +2.32%",
+    "nifty_range": "Support 25,500 / 25,200 (put open interest); resistance 26,000 (call open interest); Dec 16 low 25,637"
+  },
+  "event_flag": false,
+  "events_today": [
+    "ECB and Bank of England rate decisions (evening India time)",
+    "Two mainboard IPO listings: Social Worth Technologies, Lalbaba Engineering",
+    "Tanker attack reports near Basra (crude risk)"
+  ],
+  "watch": [
+    "Nifty hold above 25,637 (Dec 16 low); 25,500 is the next put-OI support",
+    "26,000 resistance (heavy call open interest)",
+    "Brent above $87 and the US 10-year near 4.90%"
+  ],
+  "sources": [
+    {"title": "Upstox: GIFT Nifty hints flat opening on Dec 17", "url": "https://upstox.com/news/market-news/stocks/cautious-sentiment-for-indian-stocks-gift-nifty-futures-hint-flat-opening-on-dec-17-check-key-triggers-for-today/article-205172/"},
+    {"title": "Marketcalls: Post-Market Report 16 December 2026", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-16-december-2026.html"},
+    {"title": "Eurasia Business News: Stock market at close December 16, 2026", "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"},
+    {"title": "Tapetide: FII and DII Flows in December 2026", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"},
+    {"title": "Business Today Malaysia: Wall Street barely budges after Fed hikes rates", "url": "https://www.businesstoday.com.my/2026/12/10/wall-street-barely-budges-after-fed-hikes-rates-signals-two-more-in-2027/"}
+  ]
+}

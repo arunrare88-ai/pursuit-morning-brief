@@ -1,58 +1,44 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "08:05 IST",
-  "bias": "neutral",
+  "date": "2026-12-17",
+  "generated_at": "07:45 IST",
+  "bias": "up",
   "confidence": "low",
-  "score": -1,
-  "headline": "Weak US and Asia cues vs FII buying and a falling VIX; GIFT Nifty only slightly soft, neutral",
+  "score": 2,
+  "headline": "Mild up bias: US chip rebound and Asia up, but Brent jump and Fed-hike worries cap it",
   "reasons": [
-    "US close Dec 15: S&P 500 -1.30%, Nasdaq -0.87%, Dow -1.62% after NY Fed's Williams said more tightening is likely (-1)",
-    "Asia weak at 7 AM IST: Nikkei -1.85%, Australia -1.67%, Singapore -0.87%, China -0.37% (-1)",
-    "Fed hiked to 4-4.25% on Dec 9 and tone stays hawkish; India CPI 6.17% and RBI hike also weigh (-1)",
-    "For: FIIs net bought Rs 1,068 cr on Dec 15 (DIIs net sold Rs 2,476 cr); India VIX fell about 4.8% to near 14.2 (+2)",
-    "GIFT Nifty 25,857.50 is about 0.17% below Nifty's 25,900.60 close and Brent is flat near $83.6 (0)"
+    "US rebounded on Dec 16: S&P 500 +1.17%, Nasdaq +1.48% (chips +6%); Nikkei about +1.8% and Kospi about +1.9% in morning trade",
+    "FII net bought Rs 1,984 cr on Dec 16 (provisional); DII net sold Rs 426 cr",
+    "Against: Brent settled $86.18, +3.6% on tanker attacks near Basra; GIFT Nifty is flat at 25,665.50, so no gap-up is signalled",
+    "Against: hot US PPI and a Fed that hiked on Dec 9 and signalled more in 2027; US 10-year at 4.90%; India VIX 14.58, up 2.3%",
+    "Nifty fell 0.90% to 25,666.70 on Dec 16, a second straight fall led by IT and PSU banks"
   ],
   "cues": {
-    "gift_nifty": "25,857.50 at 7:03 AM IST, -0.20% vs its previous close and about 43 points (-0.17%) below Nifty's 25,900.60 close",
-    "us_close": "Dec 15: S&P 500 -1.30% (6,893.46), Nasdaq -0.87% (23,106.43), Dow -1.62% (47,713.51); S&P futures about -0.36% early Dec 16",
-    "fed": "Fed raised rates to 4%-4.25% on Dec 9; NY Fed's Williams said inflation is much too high and further tightening is likely next year (hawkish)",
-    "asia": "Early Dec 16: Nikkei -1.85%, Australia -1.67%, Singapore -0.87%, China -0.37%; Kospi and Hang Seng not found",
-    "brent_crude": "About $83.56/bbl, +0.47% in early trade (Feb Brent near $83.24 after the US close)",
-    "usd_inr": "About 91.99 intraday on Dec 15 (rupee +0.19%); closing level not found",
-    "fii_dii_prev_day": "Dec 15 provisional: FII net +Rs 1,068 cr, DII net -Rs 2,476 cr",
-    "india_vix": "Dec 15: fell about 4.8% (headline says 5.08% to 14.21); Dec 16 pre-open reading not found",
-    "nifty_range": "Support 25,879-25,858, then 25,836-25,794 (20-day average 25,747); resistance 25,922-25,965, then 26,012-26,029"
+    "gift_nifty": "25,665.50 at 7 am IST vs Nifty close 25,666.70: about 0.0% (flat)",
+    "us_close": "Dec 16: S&P 500 6,974.08 (+1.17%), Nasdaq 23,448.50 (+1.48%), Dow 47,916.42 (+0.43%)",
+    "fed": "Fed raised rates 25 bp on Dec 9 and signalled more hikes in 2027; no Fed decision this week; hot PPI keeps hike fears alive; 10-year yield 4.90%",
+    "asia": "Morning trade Dec 17: Nikkei about +1.8%, Kospi about +1.9%, Hang Seng about -0.7%, Shanghai about -0.15%",
+    "brent_crude": "Settled $86.18 on Dec 16 (+3.62%); about $87 early Dec 17 on tanker attacks",
+    "usd_inr": "92.09 at Dec 16 close",
+    "fii_dii_prev_day": "Dec 16 provisional: FII net +Rs 1,984 cr, DII net -Rs 426 cr",
+    "india_vix": "14.58 on Dec 16, +2.32%",
+    "nifty_range": "Support 25,500 / 25,200 (put open interest); resistance 26,000 (call open interest); Dec 16 low 25,637"
   },
   "event_flag": false,
   "events_today": [
-    "Trump-Xi meeting outcome in focus after the G20",
-    "Follow-through to hawkish Fed talk and India CPI 6.17%"
+    "ECB and Bank of England rate decisions (evening India time)",
+    "Two mainboard IPO listings: Social Worth Technologies, Lalbaba Engineering",
+    "Tanker attack reports near Basra (crude risk)"
   ],
   "watch": [
-    "Hold above 25,858-25,794 support; below 25,747 the bullish view weakens",
-    "Reclaim 25,922-25,965, then 26,000-26,029",
-    "Crude and tech/AI-led global selloff"
+    "Nifty hold above 25,637 (Dec 16 low); 25,500 is the next put-OI support",
+    "26,000 resistance (heavy call open interest)",
+    "Brent above $87 and the US 10-year near 4.90%"
   ],
   "sources": [
-    {
-      "title": "Chanakya Nipothi: Nifty & Bank Nifty Outlook, 16 December 2026",
-      "url": "https://chanakyanipothi.com/nifty-bank-nifty-outlook/"
-    },
-    {
-      "title": "DSIJ: Closing Bell, Nifty 50 ends at 25,900",
-      "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-ends-at-25900-sensex-falls-143-points-due-to-profit-booking-61013"
-    },
-    {
-      "title": "HDFC Sky: Market close report, 15 December 2026",
-      "url": "https://hdfcsky.com/news/market-close-report-today-december-15-2026-nifty-sensex-edge-lower-as-inflation-offsets-us-trade-deal-ai-rotation"
-    },
-    {
-      "title": "The Company Chronicle: Stocks close lower, Dow drops 786 points",
-      "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
-    },
-    {
-      "title": "Tapetide: FII and DII Flows in December 2026",
-      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
-    }
+    {"title": "Upstox: GIFT Nifty hints flat opening on Dec 17", "url": "https://upstox.com/news/market-news/stocks/cautious-sentiment-for-indian-stocks-gift-nifty-futures-hint-flat-opening-on-dec-17-check-key-triggers-for-today/article-205172/"},
+    {"title": "Marketcalls: Post-Market Report 16 December 2026", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-16-december-2026.html"},
+    {"title": "Eurasia Business News: Stock market at close December 16, 2026", "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"},
+    {"title": "Tapetide: FII and DII Flows in December 2026", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"},
+    {"title": "Business Today Malaysia: Wall Street barely budges after Fed hikes rates", "url": "https://www.businesstoday.com.my/2026/12/10/wall-street-barely-budges-after-fed-hikes-rates-signals-two-more-in-2027/"}
   ]
 }
