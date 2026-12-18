@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "07:46 IST",
+  "bias": "up",
+  "confidence": "high",
+  "score": 4,
+  "headline": "Up bias: huge US tech rally, GIFT Nifty about +0.4% and FII buying, but oil and Fed-hike worries linger",
+  "reasons": [
+    "US rebounded sharply on Dec 17: S&P 500 about +3.2%, Nasdaq about +4.1%, Dow about +2.2% (chips led, Nvidia +11.8%); GIFT Nifty about 25,781 is roughly +0.47% over Nifty's 25,660.25 close",
+    "FII net bought Rs 1,473 cr on Dec 17 (provisional), a fourth straight day of buying; DII also net bought Rs 1,350 cr; Nikkei +0.87% and ASX +0.47% in early trade",
+    "Against: Brent was about $87.40 (+1.4%) on Dec 17 and near $88 in US hours on Middle East tanker attacks; this is close to the -1 score line",
+    "Against: Fed hike talk (Cleveland Fed's Hammack sees more hikes in 2027), US 10-year about 4.975%, Micron's weak outlook and IT stocks (Nifty IT -2% on Dec 17) may stay soft; Kospi -0.39%",
+    "Nifty has been stuck in a 25,500-26,150 range for 16 sessions; India VIX eased to 14.16 (-2.9%), just short of a scoring move"
+  ],
+  "cues": {
+    "gift_nifty": "About 25,781 at 6:33 am IST (Livemint), a 74.5-point premium to Nifty futures' previous close; about +0.47% vs Nifty close 25,660.25 (BusinessLine put it near 25,760)",
+    "us_close": "Dec 17: S&P 500 about +3.19%, Nasdaq about +4.14%, Dow about +2.21% (sources differ slightly on decimals; Dow up about 1,050 points)",
+    "fed": "Fed hiked earlier in December and more is expected; Cleveland Fed's Hammack said a few more hikes are needed next year; US 10-year about 4.975%. ECB raised its deposit rate to 2.75%; BoE held 4.0%; BoJ decides Dec 18 (a rise to 1.5% expected)",
+    "asia": "Early Dec 18: Nikkei +0.87%, Kospi -0.39%, ASX 200 +0.47%, Hang Seng futures pointing higher",
+    "brent_crude": "Brent futures +1.4% to $87.40 in Indian hours on Dec 17 (about +5% in two sessions); near $88 in US hours on Iran tanker attacks near Hormuz",
+    "usd_inr": "92.28 at Dec 17 close (provisional), 15 paise weaker",
+    "fii_dii_prev_day": "Dec 17 provisional: FII net +Rs 1,472.66 cr, DII net +Rs 1,350.49 cr",
+    "india_vix": "14.16 on Dec 17, down 0.42 points (about -2.9%) from 14.58",
+    "nifty_range": "Nifty close 25,660.25; support 25,600 / 25,500 (25,450 lower); resistance 25,700-25,800 (25,850 then 26,000); 16-session range 25,500-26,150"
+  },
+  "event_flag": false,
+  "events_today": [
+    "Bank of Japan rate decision (expected rise to 1.5%)",
+    "IT stocks may react to Accenture results and Micron's weak outlook",
+    "Middle East tanker attack reports (crude risk)"
+  ],
+  "watch": [
+    "Nifty above 25,600; 25,500 is the key support",
+    "Resistance 25,750-25,850 and the 26,000 area",
+    "Brent near $88 and the US 10-year near 5%"
+  ],
+  "sources": [
+    {
+      "title": "Indian Opinion: Sensex, Nifty set for higher opening after Wall Street rally",
+      "url": "https://indianopinion.org/sensex-nifty-set-for-higher-opening-after-wall-street-rally"
+    },
+    {
+      "title": "HDFC Sky: Sensex ends flat, Nifty slips as IT stocks drag (Dec 17)",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-17-2026-nifty-sensex-flatline-on-crude-fed"
+    },
+    {
+      "title": "Tapetide: FII and DII Flows in December 2026",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    },
+    {
+      "title": "CEO Economy: Chip stocks power Wall Street's sharpest rally in months",
+      "url": "https://ceoeconomy.com/article/chip-stocks-power-wall-streets-sharpest-rally-in-months-as-s-p-500-jum"
+    },
+    {
+      "title": "Univest: Stock market prediction for tomorrow, 18 Dec 2026",
+      "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-live"
+    },
+    {
+      "title": "KhanList: Rupee settles 15 paise lower at 92.28",
+      "url": "https://khanlist.com/story/rupee-settles-15-paise-lower-at-9228-against-us-dollar-26ab8867"
+    }
+  ]
+}
