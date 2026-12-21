@@ -1,63 +1,44 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "07:46 IST",
+  "date": "2026-12-21",
+  "generated_at": "07:52 IST",
   "bias": "up",
   "confidence": "high",
   "score": 4,
-  "headline": "Up bias: huge US tech rally, GIFT Nifty about +0.4% and FII buying, but oil and Fed-hike worries linger",
+  "headline": "Up bias: US rebound, Asia firm, FII bought Rs 4,126 cr, VIX fell; GIFT Nifty flat and oil is a risk",
   "reasons": [
-    "US rebounded sharply on Dec 17: S&P 500 about +3.2%, Nasdaq about +4.1%, Dow about +2.2% (chips led, Nvidia +11.8%); GIFT Nifty about 25,781 is roughly +0.47% over Nifty's 25,660.25 close",
-    "FII net bought Rs 1,473 cr on Dec 17 (provisional), a fourth straight day of buying; DII also net bought Rs 1,350 cr; Nikkei +0.87% and ASX +0.47% in early trade",
-    "Against: Brent was about $87.40 (+1.4%) on Dec 17 and near $88 in US hours on Middle East tanker attacks; this is close to the -1 score line",
-    "Against: Fed hike talk (Cleveland Fed's Hammack sees more hikes in 2027), US 10-year about 4.975%, Micron's weak outlook and IT stocks (Nifty IT -2% on Dec 17) may stay soft; Kospi -0.39%",
-    "Nifty has been stuck in a 25,500-26,150 range for 16 sessions; India VIX eased to 14.16 (-2.9%), just short of a scoring move"
+    "US closed higher for a 3rd day on Dec 18: S&P 500 +1.46%, Nasdaq +1.92%, Dow +1.23% (average about +1.7%); all 11 S&P sectors rose despite Micron -6.2%",
+    "FII net bought Rs 4,126 cr on Dec 18 (provisional), the biggest this month; DII net sold Rs 151 cr. Asia is firm early: Nikkei +1.45%, Kospi +1%, ASX +0.62%",
+    "India VIX fell about 5.4% to 13.39 on Dec 18; Nifty closed 25,728.55 (+0.27%), Sensex 83,654.40 (+0.08%)",
+    "Against: GIFT Nifty is signalling a flat or cautious start (about +4 pts over Nifty futures), so it scores 0 even though the US and Asia are strong; its exact level was not found",
+    "Against: Brent about $89 (+5% on the week) on Middle East tanker attacks, Fed hike talk for 2027 and an AI-led rally that may pull money from India; Nifty weekly expiry is tomorrow"
   ],
   "cues": {
-    "gift_nifty": "About 25,781 at 6:33 am IST (Livemint), a 74.5-point premium to Nifty futures' previous close; about +0.47% vs Nifty close 25,660.25 (BusinessLine put it near 25,760)",
-    "us_close": "Dec 17: S&P 500 about +3.19%, Nasdaq about +4.14%, Dow about +2.21% (sources differ slightly on decimals; Dow up about 1,050 points)",
-    "fed": "Fed hiked earlier in December and more is expected; Cleveland Fed's Hammack said a few more hikes are needed next year; US 10-year about 4.975%. ECB raised its deposit rate to 2.75%; BoE held 4.0%; BoJ decides Dec 18 (a rise to 1.5% expected)",
-    "asia": "Early Dec 18: Nikkei +0.87%, Kospi -0.39%, ASX 200 +0.47%, Hang Seng futures pointing higher",
-    "brent_crude": "Brent futures +1.4% to $87.40 in Indian hours on Dec 17 (about +5% in two sessions); near $88 in US hours on Iran tanker attacks near Hormuz",
-    "usd_inr": "92.28 at Dec 17 close (provisional), 15 paise weaker",
-    "fii_dii_prev_day": "Dec 17 provisional: FII net +Rs 1,472.66 cr, DII net +Rs 1,350.49 cr",
-    "india_vix": "14.16 on Dec 17, down 0.42 points (about -2.9%) from 14.58",
-    "nifty_range": "Nifty close 25,660.25; support 25,600 / 25,500 (25,450 lower); resistance 25,700-25,800 (25,850 then 26,000); 16-session range 25,500-26,150"
+    "gift_nifty": "Level not found. Quantsapp (06:33 IST) shows GIFT Nifty +3.90 pts and 'flat start'; The Reader (06:57 IST) says 'cautious start'. Nifty futures were about 25,802-25,821 vs Nifty close 25,728.55",
+    "us_close": "Dec 18: S&P 500 +1.46% (7,301.33), Nasdaq +1.92% (24,888.18), Dow +1.23% (49,574.63); week: S&P +3.3%, Nasdaq +5.5%",
+    "fed": "No Fed meeting today. Cleveland Fed's Hammack said more hikes may be needed next year; RBI raised repo 50 bp to 6.00% in early December (Univest, unverified). Tone: hawkish background, not a new surprise",
+    "asia": "Early Dec 21: Nikkei +1.45%, Kospi +1%, ASX 200 +0.62%; Hang Seng not found",
+    "brent_crude": "Brent about $89.13 (-0.59%) on Dec 18 and about +5% for the week; Monday morning level not found",
+    "usd_inr": "92.38 at Dec 18 close (11 paise weaker, third straight fall); Monday morning level not found",
+    "fii_dii_prev_day": "Dec 18 provisional: FII net +Rs 4,126.17 cr, DII net -Rs 150.79 cr",
+    "india_vix": "13.39 on Dec 18, down 0.77 pts (about -5.4%) per Univest; HDFC Sky headline shows 13.42 (-5.65%)",
+    "nifty_range": "Nifty close 25,728.55; support 25,700 / 25,600 / 25,500; resistance 25,800 / 26,000 / 26,100; pivot 25,757; max pain 25,750; most call OI 26,000, most put OI 25,500"
   },
   "event_flag": false,
   "events_today": [
-    "Bank of Japan rate decision (expected rise to 1.5%)",
-    "IT stocks may react to Accenture results and Micron's weak outlook",
-    "Middle East tanker attack reports (crude risk)"
+    "Nifty weekly expiry is Tuesday Dec 22 (expiry-week positioning today)",
+    "Middle East tanker-attack headlines and crude prices"
   ],
   "watch": [
-    "Nifty above 25,600; 25,500 is the key support",
-    "Resistance 25,750-25,850 and the 26,000 area",
-    "Brent near $88 and the US 10-year near 5%"
+    "Nifty holding 25,700; 25,500 is the key put-OI support",
+    "Resistance 25,800 then 26,000 (heavy call OI)",
+    "Brent near $89 and the rupee near 92.4"
   ],
   "sources": [
-    {
-      "title": "Indian Opinion: Sensex, Nifty set for higher opening after Wall Street rally",
-      "url": "https://indianopinion.org/sensex-nifty-set-for-higher-opening-after-wall-street-rally"
-    },
-    {
-      "title": "HDFC Sky: Sensex ends flat, Nifty slips as IT stocks drag (Dec 17)",
-      "url": "https://hdfcsky.com/news/market-close-report-today-december-17-2026-nifty-sensex-flatline-on-crude-fed"
-    },
-    {
-      "title": "Tapetide: FII and DII Flows in December 2026",
-      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
-    },
-    {
-      "title": "CEO Economy: Chip stocks power Wall Street's sharpest rally in months",
-      "url": "https://ceoeconomy.com/article/chip-stocks-power-wall-streets-sharpest-rally-in-months-as-s-p-500-jum"
-    },
-    {
-      "title": "Univest: Stock market prediction for tomorrow, 18 Dec 2026",
-      "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-live"
-    },
-    {
-      "title": "KhanList: Rupee settles 15 paise lower at 92.28",
-      "url": "https://khanlist.com/story/rupee-settles-15-paise-lower-at-9228-against-us-dollar-26ab8867"
-    }
+    {"title": "LA NACION: How major US stock indexes fared Friday 12/18/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"},
+    {"title": "Tapetide: FII and DII Flows in December 2026", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"},
+    {"title": "HDFC Sky: Market close report Dec 18 2026", "url": "https://hdfcsky.com/news/market-close-report-today-december-18-2026-nifty-edges-higher-sensex-flatlines-as-oil-surge-ai-pivot-weigh"},
+    {"title": "Quantsapp: Tomorrow market prediction, Mon 21 Dec", "url": "https://www.quantsapp.com/tomorrow-market-prediction"},
+    {"title": "The Reader: GIFT Nifty signals cautious start; Nikkei, Kospi up", "url": "https://thereader.ai/news/market/live-gift-nifty-signals-cautious-start-nikkei-kospi-up-1-each-6b2882579140c0259856db08"},
+    {"title": "PTI via The Week: Rupee falls 11 paise to close at 92.38", "url": "https://www.theweek.in/wire-updates/business/2026/12/18/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar.html"}
   ]
 }
