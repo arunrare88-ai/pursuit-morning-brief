@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "07:46 IST",
+  "bias": "neutral",
+  "confidence": "low",
+  "score": 1,
+  "headline": "Neutral: US up and GIFT Nifty mildly firm, but FII sold Rs 9,430 cr and Asia opened lower",
+  "reasons": [
+    "FII net sold Rs 9,429.67 cr on Dec 21 (provisional) while DII net bought Rs 7,654.64 cr; Nifty fell 0.65% to 25,562.55 with PSU banks -4.3% (single source for the flow figure)",
+    "US closed higher for a 4th day on Dec 21: S&P 500 +0.66%, Nasdaq +0.52%, Dow +0.45% (average about +0.6%), though the 10-year yield rose back above 5%",
+    "GIFT Nifty was about 25,630 at 07:05 IST, roughly +68 pts (+0.27%) over Nifty's close; this is a thin pass of the +0.25% bar and an evening reading was only +0.08%",
+    "Against: Nikkei (-0.35%) and Kospi (-1.4%) traded lower this morning, Hang Seng not yet open; Brent near $88-90 on Middle East tanker risks; many Fed officials expect 2 or more hikes next year; US PCE data is due Wednesday",
+    "India VIX rose 1.66% to 13.62 on Dec 21 (below the 3% bar, scores 0); mid and small caps fell about 1% with breadth weak (2,781 down vs 1,467 up)"
+  ],
+  "cues": {
+    "gift_nifty": "About 25,630 at 07:05 IST (Upstox), about +68 pts / +0.27% vs Nifty close 25,562.55; Dec 21 evening reading 25,583.50 (+0.08%)",
+    "us_close": "Dec 21: S&P 500 7,349.16 (+0.66%), Nasdaq Composite 25,017.28 (+0.52%), Dow 49,799.83 (+0.45%); 10-year yield about 5.01-5.02%",
+    "fed": "No Fed meeting today. AP: many Fed officials expect to raise rates at least twice next year; US PCE inflation due Wed Dec 23. Tone hawkish, no new surprise",
+    "asia": "Tue morning: Nikkei -0.35% (61,223), Kospi -1.42% (5,215), ASX 200 +0.23%; Hang Seng not yet open (Dec 21 close 22,214.80, +0.95%)",
+    "brent_crude": "About $88.36 at 07:23 IST (-0.41% on the page's own prior reading); Dec 21 settle about $90.61 (+0.7%). Sources differ on the base, so scored 0",
+    "usd_inr": "not found (Dec 21 close level not found; rupee ended marginally weaker per Multibagg)",
+    "fii_dii_prev_day": "Dec 21 provisional: FII net -Rs 9,429.67 cr, DII net +Rs 7,654.64 cr",
+    "india_vix": "13.62 on Dec 21, up 1.66% (HDFC Sky)",
+    "nifty_range": "Nifty close 25,562.55 (day low 25,532.85); support 25,500 / 25,400, then 25,100-25,000; resistance 25,820, then 26,100-26,150"
+  },
+  "event_flag": false,
+  "events_today": [
+    "Nifty weekly expiry day (Tuesday)",
+    "Middle East shipping and oil headlines; US PCE data due Wed Dec 23"
+  ],
+  "watch": [
+    "Nifty holding 25,500 / 25,400; a break opens 25,100-25,000",
+    "Resistance 25,820 then 26,100",
+    "Brent near $88-90 and FII flows after a Rs 9,430 cr sell day"
+  ],
+  "sources": [
+    {
+      "title": "Upstox: GIFT Nifty futures signal positive open on Dec 22",
+      "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-recover-today-gift-nifty-futures-signal-positive-open-on-dec-22-key-things-to-track/article-205406/"
+    },
+    {
+      "title": "HDFC Sky: Gift Nifty points to flat start for Sensex, Nifty on Tuesday",
+      "url": "https://hdfcsky.com/news/gift-nifty-points-to-flat-start-for-sensex-nifty-on-tuesday"
+    },
+    {
+      "title": "HDFC Sky: Market close report Dec 21 2026",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-21-2026-nifty-sensex-decline-as-psu-banks-pharma-stocks-drag"
+    },
+    {
+      "title": "AP via CP24: US stocks roll to another gain",
+      "url": "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+    },
+    {
+      "title": "10bmnews: Asian markets today, Nikkei and Kospi fall",
+      "url": "https://10bmnews.com/asian-markets-today-nikkei-kospi-fall-following-mondays-wall-street-rally-sp-500-futures-edge-higher/"
+    },
+    {
+      "title": "Tapetide: FII and DII Flows in December 2026",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    }
+  ]
+}
