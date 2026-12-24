@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "07:50 IST",
+  "bias": "up",
+  "confidence": "low",
+  "score": 2,
+  "headline": "Up, low confidence: Wall Street rallied, Brent -3.4%; GIFT Nifty not found, FII flat",
+  "reasons": [
+    "US closed higher on Dec 23: S&P 500 +0.82%, Nasdaq +1.14% (average about +0.98%), Dow above 50,000 for the first time, even after a hot PCE print",
+    "Brent fell about 3.4% to about $90.6-90.7 after Trump said no immediate military action against Iran; the move helps the rupee and import bill, but Brent was up about 13% in the prior five days",
+    "Against: US November PCE was 3.8% y/y and core 3.4% (three-year high), 10-year yield about 5.02%, and futures price about 83% odds of another Fed hike in January; this is a mixed backdrop, so event tone scored 0",
+    "Against: GIFT Nifty level could not be found and Asia's Dec 24 morning moves were not found (only ASX 200 futures +0.6%), so two checklist lines scored 0; FII was flat on Dec 23 (net +Rs 14 cr, single source) with DII net +Rs 160 cr",
+    "Nifty closed Dec 23 at 25,526 (+0.24%), India VIX 13.07 (-2.3%, below the 3% threshold); thin holiday-week volumes, with Dec 25 a market holiday"
+  ],
+  "cues": {
+    "gift_nifty": "not found for Dec 24; Nifty last close 25,526.00 (+60.80, +0.24%), Sensex 82,965.33 (+0.16%)",
+    "us_close": "Dec 23: S&P 500 7,378.44 (+0.82%), Nasdaq 25,028.96 (+1.14%), Dow 50,106.46 (+0.65%); US 10-year about 5.02%",
+    "fed": "Fed raised rates 25 bp to 4.00-4.25% on Dec 9; Nov PCE 3.8% y/y (forecast 3.7%), core 3.4% (three-year high); about 83% odds of another hike in January; Q3 GDP 4.3%. No Fed or RBI decision today. Tone hawkish but already priced",
+    "asia": "Dec 24 morning moves for Nikkei, Kospi and Hang Seng not found; ASX 200 futures +0.6% (ABC, 7:20am AEDT). Dec 23 close: Nikkei -1.3%, Kospi +1.0%, Hang Seng +1.6%",
+    "brent_crude": "Feb Brent settled about $90.65 on Dec 23 (-3.46%) after Trump said no immediate military action on Iran; $90.69 (-3.4%) in Asia per ABC",
+    "usd_inr": "92.845 at the Dec 23 close vs 92.79 previous (marginally weaker, single source); Dec 24 pre-open level not found",
+    "fii_dii_prev_day": "Dec 23 provisional: FII net +Rs 14.33 cr (buy 10,367.89, sell 10,353.56); DII net +Rs 160.50 cr. Single source (Tapetide)",
+    "india_vix": "13.07 at the Dec 23 close, down 0.31 points (-2.32%), per Univest",
+    "nifty_range": "Support 25,500 / 25,400 (then 25,200); resistance 25,600 / 25,700 (then 25,800); Dec 23 intraday low 25,390.50"
+  },
+  "event_flag": false,
+  "events_today": [
+    "Christmas Eve: thin volumes, US markets close early; Indian markets closed Dec 25",
+    "Iran and Strait of Hormuz headlines, chip export-curb bill news"
+  ],
+  "watch": [
+    "Nifty 25,500 support and 25,700 resistance",
+    "Brent after the 3.4% drop and Iran headlines",
+    "IT sector weakness (Nifty IT -1.3% on Dec 23) and FII flows"
+  ],
+  "sources": [
+    {
+      "title": "HDFC Sky: Market close report, Dec 23 2026",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+    },
+    {
+      "title": "Kotak Neo: Closing Bell 23 December 2026",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-23-december-2026-sensex-snaps-two-day-losing-streak-gains-134-points-nifty-above-25500/"
+    },
+    {
+      "title": "Eurasia Business News: Wall Street, Dec 23 2026",
+      "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+    },
+    {
+      "title": "Tapetide: FII and DII flows, December 2026",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    },
+    {
+      "title": "Univest: Stock market prediction for 24 December 2026",
+      "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-live"
+    },
+    {
+      "title": "ABC News: Live market updates, 24 December 2026",
+      "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+    }
+  ]
+}
