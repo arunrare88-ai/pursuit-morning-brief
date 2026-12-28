@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "07:55 IST",
+  "bias": "neutral",
+  "confidence": "low",
+  "score": 1,
+  "headline": "Neutral, low confidence: Wall St up and VIX down, but FII sold Rs 1,855 cr and GIFT Nifty is flat",
+  "reasons": [
+    "Wall Street closed higher on Dec 24 (US shut Dec 25): S&P 500 +0.7%, Nasdaq +0.6% (average about +0.65%), Dow +0.9%, in a short session",
+    "India VIX fell about 3.8% to 12.57-12.58 on Dec 24, a calm reading, even though Nifty dropped 0.96% to 25,280.40",
+    "Against: FIIs sold net Rs 1,855 cr on Dec 24 (DII bought Rs 2,211 cr); FIIs sold Rs 2,534 cr on Dec 22 and Rs 9,430 cr on Dec 21, so selling pressure has been heavy",
+    "Against: GIFT Nifty was about flat to Nifty's close (25,275.50, a 0.02% discount, last reading Dec 24); persistent US inflation (PCE 3.8%) keeps January Fed hike talk alive",
+    "Brent was about $90.5 (-0.18%) and Asia was mixed to up on Dec 24; a fresh Monday Asia and GIFT Nifty reading was not found, so those lines score 0"
+  ],
+  "cues": {
+    "gift_nifty": "Dec 24 NSE IX reading 25,275.50 (-0.11%), a 0.02% discount to Nifty's last close of 25,280.40 (-0.96%); a Monday pre-open reading was not found",
+    "us_close": "Dec 24 (short session): S&P 500 7,430.93 (+0.7%), Nasdaq 25,187.15 (+0.6%), Dow 50,539.15 (+0.9%); US shut Dec 25",
+    "fed": "No Fed or RBI decision today. US PCE 3.8% y/y (core 3.4%) strengthens expectations of another Fed rate hike in January; tone hawkish but already known",
+    "asia": "Monday morning moves not found. Dec 24 closes: Nikkei +0.70%, Kospi +0.44%, Hang Seng +0.46%",
+    "brent_crude": "About $90.49 (-0.18%) on Dec 24 per HDFC Sky; Monday price not found",
+    "usd_inr": "Rupee fell 8 paise to close at 92.93 on Dec 24; Monday pre-open level not found",
+    "fii_dii_prev_day": "Dec 24 provisional: FII net sell Rs 1,855.15 cr (buy 7,177.25, sell 9,032.40); DII net buy Rs 2,211.20 cr",
+    "india_vix": "12.57-12.58 on Dec 24, down about 3.8% (-0.49 pts)",
+    "nifty_range": "Support 25,200 / 25,000; resistance 25,400 / 25,500 (Dec 24 low about 25,253)"
+  },
+  "event_flag": false,
+  "events_today": [
+    "Year-end thin volumes; Nifty monthly series expiry on Dec 29"
+  ],
+  "watch": [
+    "Nifty 25,200 support and 25,500 resistance",
+    "FII selling after three heavy sell days out of four",
+    "Fresh GIFT Nifty and Asia moves at the open"
+  ],
+  "sources": [
+    {"title": "HDFC Sky: GIFT Nifty points to flat start for Monday", "url": "https://hdfcsky.com/news/gift-nifty-points-to-flat-start-for-sensex-nifty-on-monday"},
+    {"title": "India IPO (CNBC TV18): FIIs sell Rs 1,855 crore on Dec 24", "url": "https://www.indiaipo.in/news/detail/fiis-sell-1855-crore-worth-of-equities-on-december-24-diis-buy-2211-crore"},
+    {"title": "La Nacion (AP): How major US stock indexes fared, Dec 24 2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/"},
+    {"title": "Univest: Stock market prediction for Monday 28 Dec 2026", "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-live"}
+  ]
+}
