@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "07:50 IST",
+  "bias": "up",
+  "confidence": "low",
+  "score": 2,
+  "headline": "Mildly up, low confidence: Asia firm and FII bought Rs 1,298 cr, but Wall St dipped and Brent is back above $91",
+  "reasons": [
+    "Asia is up in early Tuesday trade (Nikkei +0.75%, Kospi +0.81%, Singapore +0.19%) after a weak Monday; FIIs bought net Rs 1,297.94 cr on Dec 28 (DII net sold Rs 441.85 cr)",
+    "Nifty recovered from a 25,163.55 low to close 25,390.65 (+0.44%); GIFT Nifty 25,418 is only about +0.11% above that close, a flat to slightly firm start",
+    "Against: Wall Street closed lower on Dec 28 (S&P 500 -0.16%, Nasdaq -0.38%, Dow -0.11%) on US strikes on Cuba and AI-chip export curbs",
+    "Against: Brent is about $91.16 (+1.12%) and the rupee fell 0.6% to 93.495 on Monday; India VIX rose 2.29% to 12.95",
+    "Today is a thin year-end session with Nifty F&O expiry; swings can be sharp around 25,200 and 25,500"
+  ],
+  "cues": {
+    "gift_nifty": "25,418 at 07:15 IST (Jan contract), about +0.11% (+27 pts) vs Nifty's last close of 25,390.65; Upstox expects a flat to slightly higher open",
+    "us_close": "Dec 28: S&P 500 7,418.97 (-0.16%), Nasdaq 25,090.63 (-0.38%), Dow 50,481.92 (-0.11%); average of S&P and Nasdaq about -0.27%",
+    "fed": "No Fed or RBI decision today. US 10-yr yield about 5.04%, edging up ahead of FOMC December minutes due later this week; tone cautious on rates, not new",
+    "asia": "Early Tuesday: Nikkei +0.75%, Kospi +0.81%, Singapore +0.19%; Hang Seng not found. Monday: Kospi -1.6% to -2%, Hang Seng -1%",
+    "brent_crude": "$91.16 at 07:03 IST, +1.12% vs previous close of $90.15 (Upstox)",
+    "usd_inr": "Rupee closed at 93.4950 on Dec 28, down 0.6% to a one-month low (previous 92.93); pre-open level not found",
+    "fii_dii_prev_day": "Dec 28 provisional: FII net buy Rs 1,297.94 cr (buy 7,639.89, sell 6,341.95); DII net sell Rs 441.85 cr",
+    "india_vix": "12.95 on Dec 28, up 2.29%",
+    "nifty_range": "Support 25,200 / 25,000 (Dec 28 low 25,163.55); resistance 25,500 / 26,000 (option open interest)"
+  },
+  "event_flag": true,
+  "events_today": [
+    "Nifty F&O expiry day (Dec 29)",
+    "Overnight US strike on a Havana naval shipyard; US-China AI-chip export curbs in focus",
+    "US FOMC minutes due later this week; Yes Bank board meeting Dec 30"
+  ],
+  "watch": [
+    "Nifty 25,200 support and 25,500 resistance",
+    "Brent holding above $91 and rupee near 93.5",
+    "Cuba and chip-curb headlines for any risk-off spillover"
+  ],
+  "sources": [
+    {"title": "Upstox: GIFT Nifty futures hint positive open on Dec 29; US-Cuba strikes, crude in focus", "url": "https://upstox.com/news/market-news/stocks/cautious-cues-for-indian-stocks-gift-nifty-futures-hint-positive-open-on-dec-29-us-cuba-strikes-crude-oil-in-focus/article-205716/"},
+    {"title": "Marketcalls: Post-Market 28 December 2026", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-28-december-2026.html"},
+    {"title": "Tapetide: FII and DII flows, December 2026", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"},
+    {"title": "AP via KRMG: How major US stock indexes fared Monday 12/28/2026", "url": "https://krmg.com/2026/12/28/how-major-us-stock-indexes-fared-monday-12-28-2026/"},
+    {"title": "HDFC Sky: Market close report Dec 28 2026", "url": "https://hdfcsky.com/news/market-close-report-today-december-28-2026-sensex-nifty-recover-from-early-losses-rise-0-4percent-each"}
+  ]
+}
