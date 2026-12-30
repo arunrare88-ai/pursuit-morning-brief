@@ -1,44 +1,43 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "07:50 IST",
-  "bias": "up",
+  "date": "2026-12-30",
+  "generated_at": "08:05 IST",
+  "bias": "neutral",
   "confidence": "low",
-  "score": 2,
-  "headline": "Mildly up, low confidence: Asia firm and FII bought Rs 1,298 cr, but Wall St dipped and Brent is above $91",
+  "score": 1,
+  "headline": "Neutral, low confidence: GIFT Nifty points to a gap-up, but Wall St fell and the US 10-yr yield is above 5.1%",
   "reasons": [
-    "Asia is up in early Tuesday trade (Nikkei +0.75%, Kospi +0.81%, Singapore +0.19%) after a weak Monday; FIIs bought net Rs 1,297.94 cr on Dec 28 (DII net sold Rs 441.85 cr)",
-    "Nifty recovered from a 25,163.55 low to close 25,390.65 (+0.44%); GIFT Nifty 25,418 is only about +0.11% above that close, a flat to slightly firm start",
-    "Against: Wall Street closed lower on Dec 28 (S&P 500 -0.16%, Nasdaq -0.38%, Dow -0.11%) on US strikes on Cuba and AI-chip export curbs",
-    "Against: Brent is about $91.16 (+1.12%) and the rupee fell 0.6% to 93.495 on Monday; India VIX rose 2.29% to 12.95",
-    "Today is a thin year-end session with Nifty F&O expiry; swings can be sharp around 25,200 and 25,500"
+    "GIFT Nifty is 25,459 at 07:15 IST, about +0.73% (+184 pts) above Nifty's Dec 29 close of 25,274.85, which points to a higher open",
+    "Asia is mostly up (Nikkei +0.4%, Hang Seng +0.5%, Shanghai +0.25%) but Kospi is -1.4%; Brent eased 0.77% to $88.68",
+    "Against: Wall Street fell for a second day on Dec 29 (S&P 500 -0.34%, Nasdaq 100 -0.60%, Dow -0.05%); US 10-yr yield above 5.1% and the dollar index at a record 106.81",
+    "Against: Nifty fell 0.46% on Dec 29 on F&O expiry and attacks on ships near the Strait of Hormuz; breadth was weak (1,783 up vs 2,398 down) and the rupee closed at 93.57",
+    "Dec 29 FII/DII flows and India VIX close are not yet found; Dec 28 flows were FII net buy Rs 1,297.94 cr, DII net sell Rs 441.85 cr"
   ],
   "cues": {
-    "gift_nifty": "25,418 at 07:15 IST (Jan contract), about +0.11% (+27 pts) vs Nifty's last close of 25,390.65; Upstox expects a flat to slightly higher open",
-    "us_close": "Dec 28: S&P 500 7,418.97 (-0.16%), Nasdaq 25,090.63 (-0.38%), Dow 50,481.92 (-0.11%); average of S&P and Nasdaq about -0.27%",
-    "fed": "No Fed or RBI decision today. US 10-yr yield about 5.04%, edging up ahead of FOMC December minutes due later this week; tone cautious on rates, not new",
-    "asia": "Early Tuesday: Nikkei +0.75%, Kospi +0.81%, Singapore +0.19%; Hang Seng not found. Monday: Kospi -1.6% to -2%, Hang Seng -1%",
-    "brent_crude": "$91.16 at 07:03 IST, +1.12% vs previous close of $90.15 (Upstox)",
-    "usd_inr": "Rupee closed at 93.4950 on Dec 28, down 0.6% to a one-month low (previous 92.93); pre-open level not found",
-    "fii_dii_prev_day": "Dec 28 provisional: FII net buy Rs 1,297.94 cr (buy 7,639.89, sell 6,341.95); DII net sell Rs 441.85 cr",
-    "india_vix": "12.95 on Dec 28, up 2.29%",
-    "nifty_range": "Support 25,200 / 25,000 (Dec 28 low 25,163.55); resistance 25,500 / 26,000 (option open interest)"
+    "gift_nifty": "25,459 at 07:15 IST, about +0.73% (+184 pts) vs Nifty's Dec 29 close of 25,274.85",
+    "us_close": "Dec 29: S&P 500 7,393 (-0.34%), Nasdaq 100 27,755 (-0.60%), Dow 50,455 (-0.05%); S&P and Nasdaq average about -0.47%",
+    "fed": "No Fed or RBI decision today. FOMC December minutes were due 12:30 am IST (content not found). US 10-yr yield above 5.1% and DXY at 106.81 are a cautious backdrop",
+    "asia": "Morning Dec 30: Nikkei +0.4%, Hang Seng +0.5%, Shanghai +0.25%, Kospi -1.4%, Singapore -0.27%; mixed with limited upside",
+    "brent_crude": "$88.68 at 07:23 IST, -0.77% vs previous close of $89.37",
+    "usd_inr": "Rupee closed at 93.57 on Dec 29 (down 7 paise from 93.50); pre-open level not found",
+    "fii_dii_prev_day": "Dec 29 provisional not found. Dec 28: FII net buy Rs 1,297.94 cr, DII net sell Rs 441.85 cr. FPI December net equity inflow about Rs 32,887 cr (NSDL, as of Dec 29)",
+    "india_vix": "Dec 29 close not found. Opened at 12.94 vs 12.95 previous close and was -0.69% at 09:51 IST on Dec 29",
+    "nifty_range": "Support about 25,150-25,200 (Dec 29 intraday low near 25,150); resistance about 25,390-25,500 (Dec 28 close and round level). Approximate, from session range"
   },
   "event_flag": true,
   "events_today": [
-    "Nifty F&O expiry day (Dec 29)",
-    "Overnight US strike on a Havana naval shipyard; US-China AI-chip export curbs in focus",
-    "US FOMC minutes due later this week; Yes Bank board meeting Dec 30"
+    "Geopolitical risk: attacks on ships near the Strait of Hormuz and US strikes on Cuba stay in focus",
+    "Four mainboard IPO listings: Sagar Defence Engineering, Krishna Buildspace, Supreet Chemicals, NDR InvIT Trust",
+    "Thin year-end session; first annual loss for Sensex and Nifty in 11 years is on the cards"
   ],
   "watch": [
-    "Nifty 25,200 support and 25,500 resistance",
-    "Brent holding above $91 and rupee near 93.5",
-    "Cuba and chip-curb headlines for any risk-off spillover"
+    "Nifty 25,150-25,200 support and 25,390-25,500 resistance",
+    "Whether the GIFT Nifty gap-up holds after the open",
+    "Brent near $88 and the rupee near 93.5"
   ],
   "sources": [
-    {"title": "Upstox: GIFT Nifty futures hint positive open on Dec 29; US-Cuba strikes, crude in focus", "url": "https://upstox.com/news/market-news/stocks/cautious-cues-for-indian-stocks-gift-nifty-futures-hint-positive-open-on-dec-29-us-cuba-strikes-crude-oil-in-focus/article-205716/"},
-    {"title": "Marketcalls: Post-Market 28 December 2026", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-28-december-2026.html"},
-    {"title": "Tapetide: FII and DII flows, December 2026", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"},
-    {"title": "AP via KRMG: How major US stock indexes fared Monday 12/28/2026", "url": "https://krmg.com/2026/12/28/how-major-us-stock-indexes-fared-monday-12-28-2026/"},
-    {"title": "HDFC Sky: Market close report Dec 28 2026", "url": "https://hdfcsky.com/news/market-close-report-today-december-28-2026-sensex-nifty-recover-from-early-losses-rise-0-4percent-each"}
+    {"title": "Upstox: GIFT Nifty futures signal positive opening on Dec 30; 5 things to know", "url": "https://upstox.com/news/market-news/stocks/strong-day-ahead-for-indian-stocks-gift-nifty-futures-signal-positive-opening-on-dec-30-5-things-to-know-today/article-205787/"},
+    {"title": "HDFC Sky: Market close report Dec 29 2026", "url": "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"},
+    {"title": "HDFC Sky: India VIX Dec 29 2026", "url": "https://hdfcsky.com/news/india-vix-falls-0-69percent-today-amid-december-fo-expiry-and-mixed-global-cues-dec-29-2026"},
+    {"title": "Tapetide: FII and DII flows, December 2026", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"}
   ]
 }
