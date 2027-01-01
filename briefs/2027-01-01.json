@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "07:45 IST",
+  "bias": "down",
+  "confidence": "medium",
+  "score": -3,
+  "headline": "Weak open likely: GIFT Nifty below close, US down 4th day, Brent +5.6% on Iran worries",
+  "reasons": [
+    "Brent jumped 5.6% to about $90 on Iran-US tension; a hostile cue for India as an oil importer",
+    "US closed lower for the 4th day: S&P 500 -0.90%, Nasdaq 100 -1.06%",
+    "GIFT Nifty 25,232 is about 0.30% below Nifty's last close of 25,309, pointing to a 77-point weaker open",
+    "Against: FIIs bought about Rs 1,493 cr and DIIs about Rs 1,283 cr on 31 Dec, and Nifty closed up 0.92%",
+    "Thin volumes expected on New Year's Day; Asian markets are shut, so there is no Asia cue"
+  ],
+  "cues": {
+    "gift_nifty": "25,232 at 7:20 IST, about -0.30% vs Nifty close 25,309 (indicates ~77 points weaker open)",
+    "us_close": "31 Dec: S&P 500 7,265 (-0.90%), Nasdaq 100 27,264 (-1.06%), Dow 49,520 (-0.88%)",
+    "fed": "not found",
+    "asia": "Major Asian markets closed for New Year's Day",
+    "brent_crude": "about $90 (intraday high 90.42), +5.6% vs 85.55 previous close",
+    "usd_inr": "not found",
+    "fii_dii_prev_day": "31 Dec provisional: FII net buy about Rs 1,492.62 cr; DII net buy about Rs 1,282.50 cr",
+    "india_vix": "not found",
+    "nifty_range": "not found"
+  },
+  "event_flag": true,
+  "events_today": [
+    "Iran-US geopolitical tension: reports the US is weighing resuming combat operations",
+    "Thin New Year's Day volumes; Asian markets closed"
+  ],
+  "watch": [
+    "Brent crude near $90 and any Iran headlines",
+    "Nifty holding 25,078 (31 Dec's previous close) versus 25,309 last close",
+    "FII flows after a Rs 39,027 cr buying month in December"
+  ],
+  "sources": [
+    {"title": "Upstox: Cautious cues for Indian stocks on New Year 2027", "url": "https://upstox.com/news/market-news/stocks/cautious-cues-for-indian-stocks-on-new-year-2027-gift-nifty-futures-signal-weak-open-on-jan-1-after-oil-price-spike/article-205916/"},
+    {"title": "Angel One: NSE BSE trading holiday calendar 2027", "url": "https://www.angelone.in/news/market-updates/stock-market-nse-bse-trading-holiday-calendar-2027-for-equity-and-derivatives-segments"},
+    {"title": "Tapetide: FII and DII flows December 2026", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"}
+  ]
+}
